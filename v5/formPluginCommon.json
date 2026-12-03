@@ -3,7 +3,8 @@
     { "id": "p1", "xs": 4, "class": "main", "table": "units" },
     { "id": "p2", "xs": 4, "class": "main", "table": "units" },
     { "id": "p3", "xs": 4, "class": "main", "table": "units" },
-    { "id": "p9", "xs": 12, "class": "main", "table": "unitsTreeTable", "height": "fill" }
+    { "id": "p9", "xs": 12, "class": "main", "table": "unitsTreeTable", "height": 150 },
+    { "id": "pxx", "xs": 12, "class": "main", "table": "unitprocinfo", "height": 150  }
   ],
 
   "spacing": 10,
@@ -103,15 +104,15 @@
     {
       "type": "button",
       "prop": "gencert",
-      "title": "Сгенерировать сертификат сервера",
+      "title": "$gencert",
       "command": "plugin_command",
       "param": "gencert"
     },
     {
-      "prop": "certExpDate",
-      "title": "Дата окончания действия сертификата",
-      "type": "text",
-      "default": 0
+      "prop": "certValidity",
+      "title": "$certValidity",
+      "type": "input",
+      "default": 360
     }
   ],
   "p3": [
@@ -147,6 +148,21 @@
         { "prop": "laststop", "title": "$laststop", "type": "text", "width": 150 },
         { "prop": "uptime", "title": "$uptime", "type": "text", "width": 150 },
         { "prop": "error", "title": "$error", "type": "text", "width": 250 }
+      ]
+    }
+  ],
+   "pxx": [
+    {
+      "title": "",
+      "type": "table",
+      "prop": "unitprocinfo",
+
+      "columns": [
+        { "prop": "version", "title": "Version", "type": "text", "width": 150 },
+        { "prop": "memrss", "title": "Memrss", "type": "text", "width": 150 },
+        { "prop": "memheap", "title": "Memheap", "type": "text", "width": 150 },
+        { "prop": "memhuse", "title": "Memhuse", "type": "text", "width": 150 },
+        { "prop": "certExpDate", "title": "$certExpDate", "type": "text", "width": 250 }
       ]
     }
   ]
