@@ -3,8 +3,9 @@
     { "id": "p1", "xs": 4, "class": "main", "table": "units" },
     { "id": "p2", "xs": 4, "class": "main", "table": "units" },
     { "id": "p3", "xs": 4, "class": "main", "table": "units" },
-    { "id": "p9", "xs": 12, "class": "main", "table": "unitsTreeTable", "height": 150 },
-    { "id": "pxx", "xs": 12, "class": "main", "table": "unitprocinfo", "height": 150  }
+    { "id": "pxx", "xs": 12, "class": "main", "table": "unitprocinfo", "height": 150  },
+    { "id": "p9", "xs": 12, "class": "main", "table": "unitsTreeTable", "height": 150 }
+    
   ],
 
   "spacing": 10,
@@ -152,18 +153,6 @@
     }
   ],
    "pxx": [
-    {
-      "title": "",
-      "type": "table",
-      "prop": "unitprocinfo",
-
-      "columns": [
-        { "prop": "version", "title": "Version", "type": "text", "width": 150 },
-        { "prop": "memrss", "title": "Memrss", "type": "text", "width": 150 },
-        { "prop": "memheap", "title": "Memheap", "type": "text", "width": 150 },
-        { "prop": "memhuse", "title": "Memhuse", "type": "text", "width": 150 },
-        { "prop": "certExpDate", "title": "$certExpDate", "type": "text", "width": 250 }
-      ]
-    }
+   { "prop": "certExpDate", "title": "$certExpDate", "type": "text" }
   ]
 }
